@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+fastapi
+uvicorn
+websockets
+edge-tts
+faster-whisper
+silero-vad
+python-dotenv
